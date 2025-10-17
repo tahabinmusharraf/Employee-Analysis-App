@@ -1,0 +1,33 @@
+:root{
+  --bg: linear-gradient(106.37deg, #ffe1bc 29.63%, #ffcfd1 51.55%, #f3c6f1 90.85%);  
+  --glass: rgba(255, 255, 255, 0.25);
+}
+
+
+.signin-page { 
+  min-height: 100vh;              
+  width: 100%;
+  font-family: "Inter", sans-serif;
+  color: rgb(173, 188, 210);
+}
+
+.App{
+  font-family: "Inter", sans-serif;
+  background: var(--bg);
+  height: 100vh; 
+  display: flex;
+  align-self: center;
+  justify-content: center;
+}
+
+.AppGlass{
+  margin: auto;
+  display: grid;
+  min-height: 97%;
+  width: 97%;
+  border-radius: 2rem;
+  background-color: var(--glass);
+  overflow: hidden;
+  grid-template-columns: 11rem auto 20rem;
+
+}
